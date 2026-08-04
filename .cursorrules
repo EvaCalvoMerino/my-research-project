@@ -1,0 +1,22 @@
+# Cursor Rules Configuration
+
+Also see AGENTS.md — the cross-agent source of truth for this project's conventions.
+
+## Core Rules
+- .cursor/rules/cursor_rules.mdc
+
+No testing/documentation/self_improve/ci_cd rules yet — this repo has no code. Add them
+back (from the `project` plugin's cursor templates) once real code is introduced.
+
+## Planning Approach
+# Default: Plan-based development (.context/plan.md)
+- .cursor/rules/dev_workflow.mdc
+
+# Advanced: TaskMaster for complex multi-dependency projects
+# Switch to this if the project grows multi-phase, dependency-heavy work:
+# - cursor-templates/planning/advanced-taskmaster/dev_workflow.mdc
+# - cursor-templates/planning/advanced-taskmaster/taskmaster_reference.mdc
+
+## Project-Specific Rules
+# Add your custom .mdc files here:
+# - project-rules/custom.mdc
